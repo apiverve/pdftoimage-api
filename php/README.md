@@ -29,7 +29,7 @@ $client = new Client('YOUR_API_KEY');
 // Make a request
 $response = $client->execute([
     'pdf' => 'https://raw.githubusercontent.com/mozilla/pdf.js/master/web/compressed.tracemonkey-pldi-09.pdf',
-    'pages' => '1-2',
+    'pages' => '1',
     'format' => 'png'
 ]);
 
@@ -55,7 +55,7 @@ use APIVerve\Pdftoimage\Exceptions\APIException;
 use APIVerve\Pdftoimage\Exceptions\ValidationException;
 
 try {
-    $response = $client->execute(['pdf' => 'https://raw.githubusercontent.com/mozilla/pdf.js/master/web/compressed.tracemonkey-pldi-09.pdf', 'pages' => '1-2', 'format' => 'png']);
+    $response = $client->execute(['pdf' => 'https://raw.githubusercontent.com/mozilla/pdf.js/master/web/compressed.tracemonkey-pldi-09.pdf', 'pages' => '1', 'format' => 'png']);
     print_r($response['data']);
 } catch (ValidationException $e) {
     echo "Validation error: " . implode(', ', $e->getErrors());

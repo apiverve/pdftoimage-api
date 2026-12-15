@@ -15,7 +15,7 @@ use APIVerve\Pdftoimage\Exceptions\ValidationException;
  * @example Basic usage
  * ```php
  * $client = new Client('your_api_key');
- * $response = $client->execute(['pdf' => 'https://raw.githubusercontent.com/mozilla/pdf.js/master/web/compressed.tracemonkey-pldi-09.pdf', 'pages' => '1-2', 'format' => 'png']);
+ * $response = $client->execute(['pdf' => 'https://raw.githubusercontent.com/mozilla/pdf.js/master/web/compressed.tracemonkey-pldi-09.pdf', 'pages' => '1', 'format' => 'png']);
  * print_r($response);
  * ```
  *
