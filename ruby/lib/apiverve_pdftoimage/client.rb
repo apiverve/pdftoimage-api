@@ -10,7 +10,7 @@ module APIVerve
     #
     # @example Basic usage
     #   client = APIVerve::Pdftoimage::Client.new(api_key: "your_api_key")
-    #   response = client.execute({ pdf: "https://raw.githubusercontent.com/mozilla/pdf.js/master/web/compressed.tracemonkey-pldi-09.pdf", pages: "1-2", format: "png" })
+    #   response = client.execute({ pdf: "https://raw.githubusercontent.com/mozilla/pdf.js/master/web/compressed.tracemonkey-pldi-09.pdf", pages: "1", format: "png" })
     #   puts response
     #
     # @see https://apiverve.com/marketplace/pdftoimage?utm_source=ruby&utm_medium=referral&utm_content=readme

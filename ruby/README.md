@@ -37,7 +37,7 @@ client = APIVerve::Pdftoimage::Client.new(api_key: "YOUR_API_KEY")
 # Make a request
 response = client.execute({
   pdf: "https://raw.githubusercontent.com/mozilla/pdf.js/master/web/compressed.tracemonkey-pldi-09.pdf",
-  pages: "1-2",
+  pages: "1",
   format: "png"
 })
 
@@ -59,7 +59,7 @@ response = client.execute_with_url("https://example.com/image.jpg")
 
 ```ruby
 begin
-  response = client.execute({ pdf: "https://raw.githubusercontent.com/mozilla/pdf.js/master/web/compressed.tracemonkey-pldi-09.pdf", pages: "1-2", format: "png" })
+  response = client.execute({ pdf: "https://raw.githubusercontent.com/mozilla/pdf.js/master/web/compressed.tracemonkey-pldi-09.pdf", pages: "1", format: "png" })
   puts response["data"]
 rescue APIVerve::Pdftoimage::ValidationError => e
   puts "Validation error: #{e.errors.join(', ')}"
