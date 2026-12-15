@@ -32,7 +32,7 @@ async function callPDFtoImageAPI() {
     try {
         const requestBody = {
     "pdf": "https://raw.githubusercontent.com/mozilla/pdf.js/master/web/compressed.tracemonkey-pldi-09.pdf",
-    "pages": "1-2",
+    "pages": "1",
     "format": "png"
 };
 

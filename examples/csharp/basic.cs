@@ -30,7 +30,7 @@ namespace APIVerve.Examples
                 client.DefaultRequestHeaders.Add("x-api-key", API_KEY);
 
                 // Request body
-                var requestBody &#x3D; new { pdf &#x3D; &quot;https://raw.githubusercontent.com/mozilla/pdf.js/master/web/compressed.tracemonkey-pldi-09.pdf&quot;, pages &#x3D; &quot;1-2&quot;, format &#x3D; &quot;png&quot; };
+                var requestBody &#x3D; new { pdf &#x3D; &quot;https://raw.githubusercontent.com/mozilla/pdf.js/master/web/compressed.tracemonkey-pldi-09.pdf&quot;, pages &#x3D; &quot;1&quot;, format &#x3D; &quot;png&quot; };
 
                 var jsonContent = JsonSerializer.Serialize(requestBody);
                 var content = new StringContent(jsonContent, Encoding.UTF8, "application/json");

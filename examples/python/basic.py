@@ -20,7 +20,7 @@ def call_pdftoimage_api():
         # Request body
         request_body &#x3D; {
     &#x27;pdf&#x27;: &#x27;https://raw.githubusercontent.com/mozilla/pdf.js/master/web/compressed.tracemonkey-pldi-09.pdf&#x27;,
-    &#x27;pages&#x27;: &#x27;1-2&#x27;,
+    &#x27;pages&#x27;: &#x27;1&#x27;,
     &#x27;format&#x27;: &#x27;png&#x27;
 }
 

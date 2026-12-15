@@ -15,7 +15,7 @@ public class BasicExample {
             // Request body
             Map&lt;String, Object&gt; parameters &#x3D; new HashMap&lt;&gt;();
         parameters.put(&quot;pdf&quot;, &quot;https://raw.githubusercontent.com/mozilla/pdf.js/master/web/compressed.tracemonkey-pldi-09.pdf&quot;);
-        parameters.put(&quot;pages&quot;, &quot;1-2&quot;);
+        parameters.put(&quot;pages&quot;, &quot;1&quot;);
         parameters.put(&quot;format&quot;, &quot;png&quot;);
 
             // Execute the API request
